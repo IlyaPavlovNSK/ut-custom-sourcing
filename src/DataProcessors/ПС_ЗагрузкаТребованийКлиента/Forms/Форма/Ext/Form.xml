@@ -1,0 +1,438 @@
+﻿<?xml version="1.0" encoding="UTF-8"?>
+<Form xmlns="http://v8.1c.ru/8.3/xcf/logform" xmlns:app="http://v8.1c.ru/8.2/managed-application/core" xmlns:cfg="http://v8.1c.ru/8.1/data/enterprise/current-config" xmlns:dcscor="http://v8.1c.ru/8.1/data-composition-system/core" xmlns:dcssch="http://v8.1c.ru/8.1/data-composition-system/schema" xmlns:dcsset="http://v8.1c.ru/8.1/data-composition-system/settings" xmlns:ent="http://v8.1c.ru/8.1/data/enterprise" xmlns:lf="http://v8.1c.ru/8.2/managed-application/logform" xmlns:style="http://v8.1c.ru/8.1/data/ui/style" xmlns:sys="http://v8.1c.ru/8.1/data/ui/fonts/system" xmlns:v8="http://v8.1c.ru/8.1/data/core" xmlns:v8ui="http://v8.1c.ru/8.1/data/ui" xmlns:web="http://v8.1c.ru/8.1/data/ui/colors/web" xmlns:win="http://v8.1c.ru/8.1/data/ui/colors/windows" xmlns:xr="http://v8.1c.ru/8.3/xcf/readable" xmlns:xs="http://www.w3.org/2001/XMLSchema" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" version="2.20">
+	<AutoCommandBar name="ФормаКоманднаяПанель" id="-1"/>
+	<Events>
+		<Event name="OnCreateAtServer">ПриСозданииНаСервере</Event>
+		<Event name="FillCheckProcessingAtServer">ОбработкаПроверкиЗаполненияНаСервере</Event>
+	</Events>
+	<ChildItems>
+		<LabelDecoration name="Декорация1" id="59">
+			<TextColor>style:AccentColor</TextColor>
+			<Title formatted="false">
+				<v8:item>
+					<v8:lang>ru</v8:lang>
+					<v8:content>1. Выберите режим загрузки</v8:content>
+				</v8:item>
+			</Title>
+			<ContextMenu name="Декорация1КонтекстноеМеню" id="60"/>
+			<ExtendedTooltip name="Декорация1РасширеннаяПодсказка" id="61"/>
+		</LabelDecoration>
+		<InputField name="РежимЗагрузки" id="53">
+			<DataPath>РежимЗагрузки</DataPath>
+			<ExtendedEditMultipleValues>true</ExtendedEditMultipleValues>
+			<ContextMenu name="РежимЗагрузкиКонтекстноеМеню" id="54"/>
+			<ExtendedTooltip name="РежимЗагрузкиРасширеннаяПодсказка" id="55"/>
+		</InputField>
+		<LabelDecoration name="Декорация3" id="65">
+			<TextColor>style:AccentColor</TextColor>
+			<Title formatted="false">
+				<v8:item>
+					<v8:lang>ru</v8:lang>
+					<v8:content>2. Загрузите данные</v8:content>
+				</v8:item>
+			</Title>
+			<ContextMenu name="Декорация3КонтекстноеМеню" id="66"/>
+			<ExtendedTooltip name="Декорация3РасширеннаяПодсказка" id="67"/>
+		</LabelDecoration>
+		<UsualGroup name="ГруппаФайл" id="47">
+			<Title>
+				<v8:item>
+					<v8:lang>ru</v8:lang>
+					<v8:content>Группа файл</v8:content>
+				</v8:item>
+			</Title>
+			<ToolTip>
+				<v8:item>
+					<v8:lang>ru</v8:lang>
+					<v8:content>Группа файл</v8:content>
+				</v8:item>
+			</ToolTip>
+			<Representation>None</Representation>
+			<ShowTitle>false</ShowTitle>
+			<ExtendedTooltip name="ГруппаФайлРасширеннаяПодсказка" id="48"/>
+			<ChildItems>
+				<InputField name="ПутьКФайлу" id="35">
+					<DataPath>ПутьКФайлу</DataPath>
+					<ChoiceButton>true</ChoiceButton>
+					<ClearButton>true</ClearButton>
+					<ExtendedEditMultipleValues>true</ExtendedEditMultipleValues>
+					<ContextMenu name="ПутьКФайлуКонтекстноеМеню" id="36"/>
+					<ExtendedTooltip name="ПутьКФайлуРасширеннаяПодсказка" id="37"/>
+					<Events>
+						<Event name="StartChoice">ПутьКФайлуНачалоВыбора</Event>
+					</Events>
+				</InputField>
+				<Button name="ПрочитатьФайл" id="38">
+					<Type>UsualButton</Type>
+					<CommandName>Form.Command.ПрочитатьФайл</CommandName>
+					<ExtendedTooltip name="ПрочитатьФайлРасширеннаяПодсказка" id="39"/>
+				</Button>
+				<LabelDecoration name="Декорация2" id="62">
+					<TextColor>style:AccentColor</TextColor>
+					<Title formatted="false">
+						<v8:item>
+							<v8:lang>ru</v8:lang>
+							<v8:content>или</v8:content>
+						</v8:item>
+					</Title>
+					<ContextMenu name="Декорация2КонтекстноеМеню" id="63"/>
+					<ExtendedTooltip name="Декорация2РасширеннаяПодсказка" id="64"/>
+				</LabelDecoration>
+				<Button name="ЗагрузитьДанные" id="43">
+					<Type>UsualButton</Type>
+					<CommandName>Form.Command.ЗагрузитьДанные</CommandName>
+					<Title>
+						<v8:item>
+							<v8:lang>ru</v8:lang>
+							<v8:content>Загрузить свободные данные</v8:content>
+						</v8:item>
+					</Title>
+					<ExtendedTooltip name="ЗагрузитьДанныеРасширеннаяПодсказка" id="44"/>
+				</Button>
+			</ChildItems>
+		</UsualGroup>
+		<LabelDecoration name="Декорация4" id="68">
+			<TextColor>style:AccentColor</TextColor>
+			<Title formatted="false">
+				<v8:item>
+					<v8:lang>ru</v8:lang>
+					<v8:content>3. Зарегистрируйте требования</v8:content>
+				</v8:item>
+			</Title>
+			<ContextMenu name="Декорация4КонтекстноеМеню" id="69"/>
+			<ExtendedTooltip name="Декорация4РасширеннаяПодсказка" id="70"/>
+		</LabelDecoration>
+		<Button name="ЗарегистрироватьТребованияКлиента" id="45">
+			<Type>UsualButton</Type>
+			<DefaultButton>true</DefaultButton>
+			<CommandName>Form.Command.ЗарегистрироватьТребованияКлиента</CommandName>
+			<Title>
+				<v8:item>
+					<v8:lang>ru</v8:lang>
+					<v8:content>Зарегистрировать требования</v8:content>
+				</v8:item>
+			</Title>
+			<ExtendedTooltip name="ЗарегистрироватьТребованияКлиентаРасширеннаяПодсказка" id="46"/>
+		</Button>
+		<Table name="ТребованияКлиента" id="1">
+			<Representation>List</Representation>
+			<AutoInsertNewRow>true</AutoInsertNewRow>
+			<EnableStartDrag>true</EnableStartDrag>
+			<EnableDrag>true</EnableDrag>
+			<DataPath>ТребованияКлиента</DataPath>
+			<RowFilter xsi:nil="true"/>
+			<ContextMenu name="ТребованияКлиентаКонтекстноеМеню" id="2"/>
+			<AutoCommandBar name="ТребованияКлиентаКоманднаяПанель" id="3">
+				<Autofill>false</Autofill>
+			</AutoCommandBar>
+			<ExtendedTooltip name="ТребованияКлиентаРасширеннаяПодсказка" id="4"/>
+			<SearchStringAddition name="ТребованияКлиентаСтрокаПоиска" id="5">
+				<AdditionSource>
+					<Item>ТребованияКлиента</Item>
+					<Type>SearchStringRepresentation</Type>
+				</AdditionSource>
+				<ContextMenu name="ТребованияКлиентаСтрокаПоискаКонтекстноеМеню" id="6"/>
+				<ExtendedTooltip name="ТребованияКлиентаСтрокаПоискаРасширеннаяПодсказка" id="7"/>
+			</SearchStringAddition>
+			<ViewStatusAddition name="ТребованияКлиентаСостояниеПросмотра" id="8">
+				<AdditionSource>
+					<Item>ТребованияКлиента</Item>
+					<Type>ViewStatusRepresentation</Type>
+				</AdditionSource>
+				<ContextMenu name="ТребованияКлиентаСостояниеПросмотраКонтекстноеМеню" id="9"/>
+				<ExtendedTooltip name="ТребованияКлиентаСостояниеПросмотраРасширеннаяПодсказка" id="10"/>
+			</ViewStatusAddition>
+			<SearchControlAddition name="ТребованияКлиентаУправлениеПоиском" id="11">
+				<AdditionSource>
+					<Item>ТребованияКлиента</Item>
+					<Type>SearchControl</Type>
+				</AdditionSource>
+				<ContextMenu name="ТребованияКлиентаУправлениеПоискомКонтекстноеМеню" id="12"/>
+				<ExtendedTooltip name="ТребованияКлиентаУправлениеПоискомРасширеннаяПодсказка" id="13"/>
+			</SearchControlAddition>
+			<ChildItems>
+				<InputField name="ТребованияКлиентаНоменклатураСтрокой" id="14">
+					<DataPath>ТребованияКлиента.НоменклатураСтрокой</DataPath>
+					<EditMode>EnterOnInput</EditMode>
+					<ExtendedEditMultipleValues>true</ExtendedEditMultipleValues>
+					<ContextMenu name="ТребованияКлиентаНоменклатураСтрокойКонтекстноеМеню" id="15"/>
+					<ExtendedTooltip name="ТребованияКлиентаНоменклатураСтрокойРасширеннаяПодсказка" id="16"/>
+				</InputField>
+				<InputField name="ТребованияКлиентаЗапрошенноеКоличество" id="23">
+					<DataPath>ТребованияКлиента.ЗапрошенноеКоличество</DataPath>
+					<EditMode>EnterOnInput</EditMode>
+					<ExtendedEditMultipleValues>true</ExtendedEditMultipleValues>
+					<ContextMenu name="ТребованияКлиентаЗапрошенноеКоличествоКонтекстноеМеню" id="24"/>
+					<ExtendedTooltip name="ТребованияКлиентаЗапрошенноеКоличествоРасширеннаяПодсказка" id="25"/>
+				</InputField>
+				<ColumnGroup name="ТребованияКлиентаГруппа1" id="49">
+					<ExtendedTooltip name="ТребованияКлиентаГруппа1РасширеннаяПодсказка" id="50"/>
+					<ChildItems>
+						<InputField name="ТребованияКлиентаЗапрошеннаяУпаковка" id="26">
+							<DataPath>ТребованияКлиента.ЗапрошеннаяУпаковкаСтрокой</DataPath>
+							<EditMode>EnterOnInput</EditMode>
+							<ExtendedEditMultipleValues>true</ExtendedEditMultipleValues>
+							<ContextMenu name="ТребованияКлиентаЗапрошеннаяУпаковкаКонтекстноеМеню" id="27"/>
+							<ExtendedTooltip name="ТребованияКлиентаЗапрошеннаяУпаковкаРасширеннаяПодсказка" id="28"/>
+						</InputField>
+						<InputField name="ТребованияКлиентаУпаковка" id="29">
+							<DataPath>ТребованияКлиента.ЗапрошеннаяУпаковка</DataPath>
+							<EditMode>EnterOnInput</EditMode>
+							<ExtendedEditMultipleValues>true</ExtendedEditMultipleValues>
+							<ContextMenu name="ТребованияКлиентаУпаковкаКонтекстноеМеню" id="30"/>
+							<ExtendedTooltip name="ТребованияКлиентаУпаковкаРасширеннаяПодсказка" id="31"/>
+						</InputField>
+					</ChildItems>
+				</ColumnGroup>
+				<ColumnGroup name="ТребованияКлиентаГруппа2" id="51">
+					<ExtendedTooltip name="ТребованияКлиентаГруппа2РасширеннаяПодсказка" id="52"/>
+					<ChildItems>
+						<InputField name="ТребованияКлиентаЗапрошенныйПроизводительСтрокой" id="17">
+							<DataPath>ТребованияКлиента.ЗапрошенныйПроизводительСтрокой</DataPath>
+							<EditMode>EnterOnInput</EditMode>
+							<ExtendedEditMultipleValues>true</ExtendedEditMultipleValues>
+							<ContextMenu name="ТребованияКлиентаЗапрошенныйПроизводительСтрокойКонтекстноеМеню" id="18"/>
+							<ExtendedTooltip name="ТребованияКлиентаЗапрошенныйПроизводительСтрокойРасширеннаяПодсказка" id="19"/>
+						</InputField>
+						<InputField name="ТребованияКлиентаЗапрошенныйПроизводитель" id="20">
+							<DataPath>ТребованияКлиента.ЗапрошенныйПроизводитель</DataPath>
+							<EditMode>EnterOnInput</EditMode>
+							<ExtendedEditMultipleValues>true</ExtendedEditMultipleValues>
+							<ContextMenu name="ТребованияКлиентаЗапрошенныйПроизводительКонтекстноеМеню" id="21"/>
+							<ExtendedTooltip name="ТребованияКлиентаЗапрошенныйПроизводительРасширеннаяПодсказка" id="22"/>
+						</InputField>
+					</ChildItems>
+				</ColumnGroup>
+				<InputField name="ТребованияКлиентаКомментарий" id="32">
+					<DataPath>ТребованияКлиента.КомментарийКлиента</DataPath>
+					<EditMode>EnterOnInput</EditMode>
+					<ExtendedEditMultipleValues>true</ExtendedEditMultipleValues>
+					<ContextMenu name="ТребованияКлиентаКомментарийКонтекстноеМеню" id="33"/>
+					<ExtendedTooltip name="ТребованияКлиентаКомментарийРасширеннаяПодсказка" id="34"/>
+				</InputField>
+				<InputField name="ТребованияКлиентаСсылка" id="56">
+					<DataPath>ТребованияКлиента.Ссылка</DataPath>
+					<EditMode>EnterOnInput</EditMode>
+					<ExtendedEditMultipleValues>true</ExtendedEditMultipleValues>
+					<ContextMenu name="ТребованияКлиентаСсылкаКонтекстноеМеню" id="57"/>
+					<ExtendedTooltip name="ТребованияКлиентаСсылкаРасширеннаяПодсказка" id="58"/>
+				</InputField>
+			</ChildItems>
+		</Table>
+	</ChildItems>
+	<Attributes>
+		<Attribute name="Объект" id="1">
+			<Type>
+				<v8:Type>cfg:DataProcessorObject.ПС_ЗагрузкаТребованийКлиента</v8:Type>
+			</Type>
+			<MainAttribute>true</MainAttribute>
+		</Attribute>
+		<Attribute name="ТребованияКлиента" id="2">
+			<Title>
+				<v8:item>
+					<v8:lang>ru</v8:lang>
+					<v8:content>Требования клиента</v8:content>
+				</v8:item>
+			</Title>
+			<Type>
+				<v8:Type>v8:ValueTable</v8:Type>
+			</Type>
+			<Columns>
+				<Column name="НоменклатураСтрокой" id="1">
+					<Title>
+						<v8:item>
+							<v8:lang>ru</v8:lang>
+							<v8:content>Номенклатура строкой</v8:content>
+						</v8:item>
+					</Title>
+					<Type>
+						<v8:Type>xs:string</v8:Type>
+						<v8:StringQualifiers>
+							<v8:Length>150</v8:Length>
+							<v8:AllowedLength>Variable</v8:AllowedLength>
+						</v8:StringQualifiers>
+					</Type>
+					<FillCheck>ShowError</FillCheck>
+				</Column>
+				<Column name="ЗапрошенныйПроизводительСтрокой" id="2">
+					<Title>
+						<v8:item>
+							<v8:lang>ru</v8:lang>
+							<v8:content>Запрошенный производитель (строкой)</v8:content>
+						</v8:item>
+					</Title>
+					<Type>
+						<v8:Type>xs:string</v8:Type>
+						<v8:StringQualifiers>
+							<v8:Length>150</v8:Length>
+							<v8:AllowedLength>Variable</v8:AllowedLength>
+						</v8:StringQualifiers>
+					</Type>
+				</Column>
+				<Column name="ЗапрошенныйПроизводитель" id="3">
+					<Title>
+						<v8:item>
+							<v8:lang>ru</v8:lang>
+							<v8:content>Запрошенный производитель</v8:content>
+						</v8:item>
+					</Title>
+					<Type>
+						<v8:Type>cfg:CatalogRef.Производители</v8:Type>
+					</Type>
+					<FillCheck>ShowError</FillCheck>
+				</Column>
+				<Column name="ЗапрошенноеКоличество" id="4">
+					<Title>
+						<v8:item>
+							<v8:lang>ru</v8:lang>
+							<v8:content>Запрошенное количество</v8:content>
+						</v8:item>
+					</Title>
+					<Type>
+						<v8:TypeSet>cfg:DefinedType.ПС_КоличествоДробное</v8:TypeSet>
+					</Type>
+				</Column>
+				<Column name="ЗапрошеннаяУпаковкаСтрокой" id="5">
+					<Title>
+						<v8:item>
+							<v8:lang>ru</v8:lang>
+							<v8:content>Запрошенная упаковка (строкой)</v8:content>
+						</v8:item>
+					</Title>
+					<Type>
+						<v8:Type>xs:string</v8:Type>
+						<v8:StringQualifiers>
+							<v8:Length>10</v8:Length>
+							<v8:AllowedLength>Variable</v8:AllowedLength>
+						</v8:StringQualifiers>
+					</Type>
+				</Column>
+				<Column name="ЗапрошеннаяУпаковка" id="6">
+					<Title>
+						<v8:item>
+							<v8:lang>ru</v8:lang>
+							<v8:content>Запрошенная упаковка</v8:content>
+						</v8:item>
+					</Title>
+					<Type>
+						<v8:Type>cfg:CatalogRef.УпаковкиЕдиницыИзмерения</v8:Type>
+					</Type>
+					<FillCheck>ShowError</FillCheck>
+				</Column>
+				<Column name="КомментарийКлиента" id="7">
+					<Title>
+						<v8:item>
+							<v8:lang>ru</v8:lang>
+							<v8:content>Комментарий клиента</v8:content>
+						</v8:item>
+					</Title>
+					<Type>
+						<v8:Type>xs:string</v8:Type>
+						<v8:StringQualifiers>
+							<v8:Length>0</v8:Length>
+							<v8:AllowedLength>Variable</v8:AllowedLength>
+						</v8:StringQualifiers>
+					</Type>
+				</Column>
+				<Column name="Ссылка" id="8">
+					<Title>
+						<v8:item>
+							<v8:lang>ru</v8:lang>
+							<v8:content>Ссылка</v8:content>
+						</v8:item>
+					</Title>
+					<Type>
+						<v8:Type>cfg:CatalogRef.ПС_ТребованияКлиентов</v8:Type>
+					</Type>
+				</Column>
+			</Columns>
+		</Attribute>
+		<Attribute name="ПутьКФайлу" id="3">
+			<Title>
+				<v8:item>
+					<v8:lang>ru</v8:lang>
+					<v8:content>Путь к файлу</v8:content>
+				</v8:item>
+			</Title>
+			<Type>
+				<v8:Type>xs:string</v8:Type>
+				<v8:StringQualifiers>
+					<v8:Length>0</v8:Length>
+					<v8:AllowedLength>Variable</v8:AllowedLength>
+				</v8:StringQualifiers>
+			</Type>
+		</Attribute>
+		<Attribute name="РежимЗагрузки" id="4">
+			<Title>
+				<v8:item>
+					<v8:lang>ru</v8:lang>
+					<v8:content>Режим загрузки</v8:content>
+				</v8:item>
+			</Title>
+			<Type>
+				<v8:Type>cfg:EnumRef.ПС_РежимыЗагрузкиТребованийКлиента</v8:Type>
+			</Type>
+		</Attribute>
+	</Attributes>
+	<Commands>
+		<Command name="ПрочитатьФайл" id="1">
+			<Title>
+				<v8:item>
+					<v8:lang>ru</v8:lang>
+					<v8:content>Прочитать файл</v8:content>
+				</v8:item>
+			</Title>
+			<ToolTip>
+				<v8:item>
+					<v8:lang>ru</v8:lang>
+					<v8:content>Прочитать файл</v8:content>
+				</v8:item>
+			</ToolTip>
+			<Action>ПрочитатьФайл</Action>
+		</Command>
+		<Command name="ЗагрузитьДанные" id="2">
+			<Title>
+				<v8:item>
+					<v8:lang>ru</v8:lang>
+					<v8:content>Загрузить данные</v8:content>
+				</v8:item>
+			</Title>
+			<ToolTip>
+				<v8:item>
+					<v8:lang>ru</v8:lang>
+					<v8:content>Загрузить данные</v8:content>
+				</v8:item>
+			</ToolTip>
+			<Action>ЗагрузитьДанные</Action>
+		</Command>
+		<Command name="ЗарегистрироватьТребованияКлиента" id="3">
+			<Title>
+				<v8:item>
+					<v8:lang>ru</v8:lang>
+					<v8:content>Зарегистрировать требования клиента</v8:content>
+				</v8:item>
+			</Title>
+			<ToolTip>
+				<v8:item>
+					<v8:lang>ru</v8:lang>
+					<v8:content>Зарегистрировать требования клиента</v8:content>
+				</v8:item>
+			</ToolTip>
+			<Action>ЗарегистрироватьТребованияКлиента</Action>
+		</Command>
+	</Commands>
+	<Parameters>
+		<Parameter name="ЗаказКлиента">
+			<Type>
+				<v8:Type>cfg:DocumentRef.ЗаказКлиента</v8:Type>
+			</Type>
+			<KeyParameter>true</KeyParameter>
+		</Parameter>
+		<Parameter name="Сделка">
+			<Type>
+				<v8:Type>cfg:CatalogRef.СделкиСКлиентами</v8:Type>
+			</Type>
+			<KeyParameter>true</KeyParameter>
+		</Parameter>
+	</Parameters>
+</Form>

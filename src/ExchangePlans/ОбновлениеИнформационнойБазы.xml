@@ -1,0 +1,39 @@
+﻿<?xml version="1.0" encoding="UTF-8"?>
+<MetaDataObject xmlns="http://v8.1c.ru/8.3/MDClasses" xmlns:app="http://v8.1c.ru/8.2/managed-application/core" xmlns:cfg="http://v8.1c.ru/8.1/data/enterprise/current-config" xmlns:cmi="http://v8.1c.ru/8.2/managed-application/cmi" xmlns:ent="http://v8.1c.ru/8.1/data/enterprise" xmlns:lf="http://v8.1c.ru/8.2/managed-application/logform" xmlns:style="http://v8.1c.ru/8.1/data/ui/style" xmlns:sys="http://v8.1c.ru/8.1/data/ui/fonts/system" xmlns:v8="http://v8.1c.ru/8.1/data/core" xmlns:v8ui="http://v8.1c.ru/8.1/data/ui" xmlns:web="http://v8.1c.ru/8.1/data/ui/colors/web" xmlns:win="http://v8.1c.ru/8.1/data/ui/colors/windows" xmlns:xen="http://v8.1c.ru/8.3/xcf/enums" xmlns:xpr="http://v8.1c.ru/8.3/xcf/predef" xmlns:xr="http://v8.1c.ru/8.3/xcf/readable" xmlns:xs="http://www.w3.org/2001/XMLSchema" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" version="2.20">
+	<ExchangePlan uuid="db88d5e3-c94d-493a-b2e7-797d9a727440">
+		<InternalInfo>
+			<xr:ThisNode>dc2f244d-432a-4f4e-a367-a954f4aeebcb</xr:ThisNode>
+			<xr:GeneratedType name="ExchangePlanObject.ОбновлениеИнформационнойБазы" category="Object">
+				<xr:TypeId>82c3b104-323d-4f8c-a5fa-67daa4ea19f0</xr:TypeId>
+				<xr:ValueId>352b29da-2ab2-417d-bcb9-49f3bdc672fb</xr:ValueId>
+			</xr:GeneratedType>
+			<xr:GeneratedType name="ExchangePlanRef.ОбновлениеИнформационнойБазы" category="Ref">
+				<xr:TypeId>98c4d086-e3b8-4aea-a7f2-43386b76c067</xr:TypeId>
+				<xr:ValueId>f5c324aa-438d-4c73-b96a-cacc3f952662</xr:ValueId>
+			</xr:GeneratedType>
+			<xr:GeneratedType name="ExchangePlanSelection.ОбновлениеИнформационнойБазы" category="Selection">
+				<xr:TypeId>8cea9c92-147a-4867-87cb-715bb9369769</xr:TypeId>
+				<xr:ValueId>14229922-3b2a-488c-887e-f28702c63232</xr:ValueId>
+			</xr:GeneratedType>
+			<xr:GeneratedType name="ExchangePlanList.ОбновлениеИнформационнойБазы" category="List">
+				<xr:TypeId>b71f5574-b074-4766-974b-e8bae4559bc7</xr:TypeId>
+				<xr:ValueId>fc79ff68-f279-4e0b-9ae3-ffe1f8348058</xr:ValueId>
+			</xr:GeneratedType>
+			<xr:GeneratedType name="ExchangePlanManager.ОбновлениеИнформационнойБазы" category="Manager">
+				<xr:TypeId>46a690e3-8dc4-4d85-a290-30ce98820e78</xr:TypeId>
+				<xr:ValueId>e022391a-d5d3-4ca0-b81a-2712c7a21356</xr:ValueId>
+			</xr:GeneratedType>
+			<xr:PropertyState>
+				<xr:Property>Content</xr:Property>
+				<xr:State>Extended</xr:State>
+			</xr:PropertyState>
+		</InternalInfo>
+		<Properties>
+			<ObjectBelonging>Adopted</ObjectBelonging>
+			<Name>ОбновлениеИнформационнойБазы</Name>
+			<Comment/>
+			<ExtendedConfigurationObject>3fc019d1-aec8-4835-96c5-3bbf43da0b94</ExtendedConfigurationObject>
+		</Properties>
+		<ChildObjects/>
+	</ExchangePlan>
+</MetaDataObject>

@@ -1,0 +1,440 @@
+﻿<?xml version="1.0" encoding="UTF-8"?>
+<Form xmlns="http://v8.1c.ru/8.3/xcf/logform" xmlns:app="http://v8.1c.ru/8.2/managed-application/core" xmlns:cfg="http://v8.1c.ru/8.1/data/enterprise/current-config" xmlns:dcscor="http://v8.1c.ru/8.1/data-composition-system/core" xmlns:dcssch="http://v8.1c.ru/8.1/data-composition-system/schema" xmlns:dcsset="http://v8.1c.ru/8.1/data-composition-system/settings" xmlns:ent="http://v8.1c.ru/8.1/data/enterprise" xmlns:lf="http://v8.1c.ru/8.2/managed-application/logform" xmlns:style="http://v8.1c.ru/8.1/data/ui/style" xmlns:sys="http://v8.1c.ru/8.1/data/ui/fonts/system" xmlns:v8="http://v8.1c.ru/8.1/data/core" xmlns:v8ui="http://v8.1c.ru/8.1/data/ui" xmlns:web="http://v8.1c.ru/8.1/data/ui/colors/web" xmlns:win="http://v8.1c.ru/8.1/data/ui/colors/windows" xmlns:xr="http://v8.1c.ru/8.3/xcf/readable" xmlns:xs="http://www.w3.org/2001/XMLSchema" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" version="2.20">
+	<AutoTime>CurrentOrLast</AutoTime>
+	<UsePostingMode>Auto</UsePostingMode>
+	<RepostOnWrite>true</RepostOnWrite>
+	<AutoCommandBar name="ФормаКоманднаяПанель" id="-1"/>
+	<Events>
+		<Event name="OnCreateAtServer">ПриСозданииНаСервере</Event>
+	</Events>
+	<ChildItems>
+		<UsualGroup name="Группа1" id="158">
+			<Representation>None</Representation>
+			<ShowTitle>false</ShowTitle>
+			<ExtendedTooltip name="Группа1РасширеннаяПодсказка" id="159"/>
+			<ChildItems>
+				<InputField name="Номер" id="1">
+					<DataPath>Объект.Number</DataPath>
+					<EditMode>EnterOnInput</EditMode>
+					<ExtendedEditMultipleValues>true</ExtendedEditMultipleValues>
+					<ContextMenu name="НомерКонтекстноеМеню" id="2"/>
+					<ExtendedTooltip name="НомерРасширеннаяПодсказка" id="3"/>
+				</InputField>
+				<InputField name="Дата" id="4">
+					<DataPath>Объект.Date</DataPath>
+					<EditMode>EnterOnInput</EditMode>
+					<ExtendedEditMultipleValues>true</ExtendedEditMultipleValues>
+					<ContextMenu name="ДатаКонтекстноеМеню" id="5"/>
+					<ExtendedTooltip name="ДатаРасширеннаяПодсказка" id="6"/>
+				</InputField>
+			</ChildItems>
+		</UsualGroup>
+		<UsualGroup name="Группа2" id="160">
+			<ExtendedTooltip name="Группа2РасширеннаяПодсказка" id="161"/>
+			<ChildItems>
+				<InputField name="СтатусДокумента" id="13">
+					<DataPath>Объект.СтатусДокумента</DataPath>
+					<EditMode>EnterOnInput</EditMode>
+					<ExtendedEditMultipleValues>true</ExtendedEditMultipleValues>
+					<ContextMenu name="СтатусДокументаКонтекстноеМеню" id="14"/>
+					<ExtendedTooltip name="СтатусДокументаРасширеннаяПодсказка" id="15"/>
+				</InputField>
+				<InputField name="ВидЗапроса" id="10">
+					<DataPath>Объект.ВидЗапроса</DataPath>
+					<EditMode>EnterOnInput</EditMode>
+					<ExtendedEditMultipleValues>true</ExtendedEditMultipleValues>
+					<ContextMenu name="ВидЗапросаКонтекстноеМеню" id="11"/>
+					<ExtendedTooltip name="ВидЗапросаРасширеннаяПодсказка" id="12"/>
+				</InputField>
+				<InputField name="Ответственный" id="7">
+					<DataPath>Объект.Ответственный</DataPath>
+					<EditMode>EnterOnInput</EditMode>
+					<ExtendedEditMultipleValues>true</ExtendedEditMultipleValues>
+					<ContextMenu name="ОтветственныйКонтекстноеМеню" id="8"/>
+					<ExtendedTooltip name="ОтветственныйРасширеннаяПодсказка" id="9"/>
+				</InputField>
+			</ChildItems>
+		</UsualGroup>
+		<Table name="Поставщики" id="20">
+			<Representation>List</Representation>
+			<AutoInsertNewRow>true</AutoInsertNewRow>
+			<EnableStartDrag>true</EnableStartDrag>
+			<EnableDrag>true</EnableDrag>
+			<DataPath>Объект.Поставщики</DataPath>
+			<RowFilter xsi:nil="true"/>
+			<ContextMenu name="ПоставщикиКонтекстноеМеню" id="21"/>
+			<AutoCommandBar name="ПоставщикиКоманднаяПанель" id="22"/>
+			<ExtendedTooltip name="ПоставщикиРасширеннаяПодсказка" id="23"/>
+			<SearchStringAddition name="ПоставщикиСтрокаПоиска" id="24">
+				<AdditionSource>
+					<Item>Поставщики</Item>
+					<Type>SearchStringRepresentation</Type>
+				</AdditionSource>
+				<ContextMenu name="ПоставщикиСтрокаПоискаКонтекстноеМеню" id="25"/>
+				<ExtendedTooltip name="ПоставщикиСтрокаПоискаРасширеннаяПодсказка" id="26"/>
+			</SearchStringAddition>
+			<ViewStatusAddition name="ПоставщикиСостояниеПросмотра" id="27">
+				<AdditionSource>
+					<Item>Поставщики</Item>
+					<Type>ViewStatusRepresentation</Type>
+				</AdditionSource>
+				<ContextMenu name="ПоставщикиСостояниеПросмотраКонтекстноеМеню" id="28"/>
+				<ExtendedTooltip name="ПоставщикиСостояниеПросмотраРасширеннаяПодсказка" id="29"/>
+			</ViewStatusAddition>
+			<SearchControlAddition name="ПоставщикиУправлениеПоиском" id="30">
+				<AdditionSource>
+					<Item>Поставщики</Item>
+					<Type>SearchControl</Type>
+				</AdditionSource>
+				<ContextMenu name="ПоставщикиУправлениеПоискомКонтекстноеМеню" id="31"/>
+				<ExtendedTooltip name="ПоставщикиУправлениеПоискомРасширеннаяПодсказка" id="32"/>
+			</SearchControlAddition>
+			<Events>
+				<Event name="OnActivateRow">ПоставщикиПриАктивизацииСтроки</Event>
+			</Events>
+			<ChildItems>
+				<LabelField name="ПоставщикиНомерСтроки" id="33">
+					<DataPath>Объект.Поставщики.LineNumber</DataPath>
+					<EditMode>EnterOnInput</EditMode>
+					<ContextMenu name="ПоставщикиНомерСтрокиКонтекстноеМеню" id="34"/>
+					<ExtendedTooltip name="ПоставщикиНомерСтрокиРасширеннаяПодсказка" id="35"/>
+				</LabelField>
+				<InputField name="ПоставщикиСтатусЗапроса" id="36">
+					<DataPath>Объект.Поставщики.СтатусЗапроса</DataPath>
+					<EditMode>EnterOnInput</EditMode>
+					<ExtendedEditMultipleValues>true</ExtendedEditMultipleValues>
+					<ContextMenu name="ПоставщикиСтатусЗапросаКонтекстноеМеню" id="37"/>
+					<ExtendedTooltip name="ПоставщикиСтатусЗапросаРасширеннаяПодсказка" id="38"/>
+				</InputField>
+				<InputField name="ПоставщикиПоставщик" id="39">
+					<DataPath>Объект.Поставщики.Поставщик</DataPath>
+					<EditMode>EnterOnInput</EditMode>
+					<ExtendedEditMultipleValues>true</ExtendedEditMultipleValues>
+					<ContextMenu name="ПоставщикиПоставщикКонтекстноеМеню" id="40"/>
+					<ExtendedTooltip name="ПоставщикиПоставщикРасширеннаяПодсказка" id="41"/>
+				</InputField>
+				<ColumnGroup name="ПоставщикиГруппа1" id="132">
+					<ExtendedTooltip name="ПоставщикиГруппа1РасширеннаяПодсказка" id="133"/>
+					<ChildItems>
+						<InputField name="ПоставщикиСоглашениеСПоставщиком" id="42">
+							<DataPath>Объект.Поставщики.СоглашениеСПоставщиком</DataPath>
+							<EditMode>EnterOnInput</EditMode>
+							<ExtendedEditMultipleValues>true</ExtendedEditMultipleValues>
+							<ContextMenu name="ПоставщикиСоглашениеСПоставщикомКонтекстноеМеню" id="43"/>
+							<ExtendedTooltip name="ПоставщикиСоглашениеСПоставщикомРасширеннаяПодсказка" id="44"/>
+						</InputField>
+						<LabelField name="ПоставщикиСоглашениеСПоставщикомВидЦеныПоставщика" id="174">
+							<DataPath>Объект.Поставщики.СоглашениеСПоставщиком.ВидЦеныПоставщика</DataPath>
+							<Title>
+								<v8:item>
+									<v8:lang>ru</v8:lang>
+									<v8:content>Вид цены поставщика</v8:content>
+								</v8:item>
+							</Title>
+							<EditMode>EnterOnInput</EditMode>
+							<ContextMenu name="ПоставщикиСоглашениеСПоставщикомВидЦеныПоставщикаКонтекстноеМеню" id="175"/>
+							<ExtendedTooltip name="ПоставщикиСоглашениеСПоставщикомВидЦеныПоставщикаРасширеннаяПодсказка" id="176"/>
+						</LabelField>
+					</ChildItems>
+				</ColumnGroup>
+				<ColumnGroup name="ПоставщикиГруппа2" id="134">
+					<ExtendedTooltip name="ПоставщикиГруппа2РасширеннаяПодсказка" id="135"/>
+					<ChildItems>
+						<InputField name="ПоставщикиЭПочтаОтправителя" id="48">
+							<DataPath>Объект.Поставщики.ЭПочтаОтправителя</DataPath>
+							<EditMode>EnterOnInput</EditMode>
+							<ExtendedEditMultipleValues>true</ExtendedEditMultipleValues>
+							<ContextMenu name="ПоставщикиЭПочтаОтправителяКонтекстноеМеню" id="49"/>
+							<ExtendedTooltip name="ПоставщикиЭПочтаОтправителяРасширеннаяПодсказка" id="50"/>
+						</InputField>
+						<InputField name="ПоставщикиФИООтправителя" id="54">
+							<DataPath>Объект.Поставщики.ФИООтправителя</DataPath>
+							<EditMode>EnterOnInput</EditMode>
+							<ExtendedEditMultipleValues>true</ExtendedEditMultipleValues>
+							<ContextMenu name="ПоставщикиФИООтправителяКонтекстноеМеню" id="55"/>
+							<ExtendedTooltip name="ПоставщикиФИООтправителяРасширеннаяПодсказка" id="56"/>
+							<Events>
+								<Event name="OnChange">ПоставщикиФИООтправителяПриИзменении</Event>
+							</Events>
+						</InputField>
+					</ChildItems>
+				</ColumnGroup>
+				<ColumnGroup name="ПоставщикиГруппа3" id="136">
+					<ExtendedTooltip name="ПоставщикиГруппа3РасширеннаяПодсказка" id="137"/>
+					<ChildItems>
+						<InputField name="ПоставщикиЭПочтаПолучателя" id="51">
+							<DataPath>Объект.Поставщики.ЭПочтаПолучателя</DataPath>
+							<EditMode>EnterOnInput</EditMode>
+							<ExtendedEditMultipleValues>true</ExtendedEditMultipleValues>
+							<ContextMenu name="ПоставщикиЭПочтаПолучателяКонтекстноеМеню" id="52"/>
+							<ExtendedTooltip name="ПоставщикиЭПочтаПолучателяРасширеннаяПодсказка" id="53"/>
+						</InputField>
+						<InputField name="ПоставщикиФИОПолучателя" id="57">
+							<DataPath>Объект.Поставщики.ФИОПолучателя</DataPath>
+							<EditMode>EnterOnInput</EditMode>
+							<ExtendedEditMultipleValues>true</ExtendedEditMultipleValues>
+							<ContextMenu name="ПоставщикиФИОПолучателяКонтекстноеМеню" id="58"/>
+							<ExtendedTooltip name="ПоставщикиФИОПолучателяРасширеннаяПодсказка" id="59"/>
+						</InputField>
+					</ChildItems>
+				</ColumnGroup>
+				<InputField name="ПоставщикиДатаАктуальности" id="60">
+					<DataPath>Объект.Поставщики.ДатаАктуальности</DataPath>
+					<EditMode>EnterOnInput</EditMode>
+					<ExtendedEditMultipleValues>true</ExtendedEditMultipleValues>
+					<ContextMenu name="ПоставщикиДатаАктуальностиКонтекстноеМеню" id="61"/>
+					<ExtendedTooltip name="ПоставщикиДатаАктуальностиРасширеннаяПодсказка" id="62"/>
+				</InputField>
+				<ColumnGroup name="ПоставщикиГруппа4" id="138">
+					<ExtendedTooltip name="ПоставщикиГруппа4РасширеннаяПодсказка" id="139"/>
+					<ChildItems>
+						<InputField name="ПоставщикиДатаОтправки" id="63">
+							<DataPath>Объект.Поставщики.ДатаОтправки</DataPath>
+							<EditMode>EnterOnInput</EditMode>
+							<ExtendedEditMultipleValues>true</ExtendedEditMultipleValues>
+							<ContextMenu name="ПоставщикиДатаОтправкиКонтекстноеМеню" id="64"/>
+							<ExtendedTooltip name="ПоставщикиДатаОтправкиРасширеннаяПодсказка" id="65"/>
+						</InputField>
+						<ColumnGroup name="ПоставщикиГруппа5" id="140">
+							<Group>Horizontal</Group>
+							<ExtendedTooltip name="ПоставщикиГруппа5РасширеннаяПодсказка" id="141"/>
+							<ChildItems>
+								<InputField name="ПоставщикиДатаОтветаПлан" id="66">
+									<DataPath>Объект.Поставщики.ДатаОтветаПлан</DataPath>
+									<EditMode>EnterOnInput</EditMode>
+									<ExtendedEditMultipleValues>true</ExtendedEditMultipleValues>
+									<ContextMenu name="ПоставщикиДатаОтветаПланКонтекстноеМеню" id="67"/>
+									<ExtendedTooltip name="ПоставщикиДатаОтветаПланРасширеннаяПодсказка" id="68"/>
+								</InputField>
+								<InputField name="ПоставщикиДатаОтветаФакт" id="69">
+									<DataPath>Объект.Поставщики.ДатаОтветаФакт</DataPath>
+									<EditMode>EnterOnInput</EditMode>
+									<ExtendedEditMultipleValues>true</ExtendedEditMultipleValues>
+									<ContextMenu name="ПоставщикиДатаОтветаФактКонтекстноеМеню" id="70"/>
+									<ExtendedTooltip name="ПоставщикиДатаОтветаФактРасширеннаяПодсказка" id="71"/>
+								</InputField>
+							</ChildItems>
+						</ColumnGroup>
+					</ChildItems>
+				</ColumnGroup>
+			</ChildItems>
+		</Table>
+		<Table name="Товары" id="74">
+			<Representation>List</Representation>
+			<AutoInsertNewRow>true</AutoInsertNewRow>
+			<EnableStartDrag>true</EnableStartDrag>
+			<EnableDrag>true</EnableDrag>
+			<DataPath>Объект.Товары</DataPath>
+			<RowFilter xsi:nil="true"/>
+			<ContextMenu name="ТоварыКонтекстноеМеню" id="75"/>
+			<AutoCommandBar name="ТоварыКоманднаяПанель" id="76">
+				<Autofill>false</Autofill>
+			</AutoCommandBar>
+			<ExtendedTooltip name="ТоварыРасширеннаяПодсказка" id="77"/>
+			<SearchStringAddition name="ТоварыСтрокаПоиска" id="78">
+				<AdditionSource>
+					<Item>Товары</Item>
+					<Type>SearchStringRepresentation</Type>
+				</AdditionSource>
+				<ContextMenu name="ТоварыСтрокаПоискаКонтекстноеМеню" id="79"/>
+				<ExtendedTooltip name="ТоварыСтрокаПоискаРасширеннаяПодсказка" id="80"/>
+			</SearchStringAddition>
+			<ViewStatusAddition name="ТоварыСостояниеПросмотра" id="81">
+				<AdditionSource>
+					<Item>Товары</Item>
+					<Type>ViewStatusRepresentation</Type>
+				</AdditionSource>
+				<ContextMenu name="ТоварыСостояниеПросмотраКонтекстноеМеню" id="82"/>
+				<ExtendedTooltip name="ТоварыСостояниеПросмотраРасширеннаяПодсказка" id="83"/>
+			</ViewStatusAddition>
+			<SearchControlAddition name="ТоварыУправлениеПоиском" id="84">
+				<AdditionSource>
+					<Item>Товары</Item>
+					<Type>SearchControl</Type>
+				</AdditionSource>
+				<ContextMenu name="ТоварыУправлениеПоискомКонтекстноеМеню" id="85"/>
+				<ExtendedTooltip name="ТоварыУправлениеПоискомРасширеннаяПодсказка" id="86"/>
+			</SearchControlAddition>
+			<ChildItems>
+				<LabelField name="ТоварыНомерСтроки" id="87">
+					<DataPath>Объект.Товары.LineNumber</DataPath>
+					<EditMode>EnterOnInput</EditMode>
+					<ContextMenu name="ТоварыНомерСтрокиКонтекстноеМеню" id="88"/>
+					<ExtendedTooltip name="ТоварыНомерСтрокиРасширеннаяПодсказка" id="89"/>
+				</LabelField>
+				<InputField name="ТоварыНоменклатура" id="90">
+					<DataPath>Объект.Товары.Номенклатура</DataPath>
+					<EditMode>EnterOnInput</EditMode>
+					<ExtendedEditMultipleValues>true</ExtendedEditMultipleValues>
+					<ContextMenu name="ТоварыНоменклатураКонтекстноеМеню" id="91"/>
+					<ExtendedTooltip name="ТоварыНоменклатураРасширеннаяПодсказка" id="92"/>
+				</InputField>
+				<InputField name="ТоварыПроизводитель" id="155">
+					<DataPath>Объект.Товары.Номенклатура.Производитель</DataPath>
+					<EditMode>EnterOnInput</EditMode>
+					<ExtendedEditMultipleValues>true</ExtendedEditMultipleValues>
+					<ContextMenu name="ТоварыПроизводительКонтекстноеМеню" id="156"/>
+					<ExtendedTooltip name="ТоварыПроизводительРасширеннаяПодсказка" id="157"/>
+				</InputField>
+				<ColumnGroup name="ТоварыГруппа1" id="142">
+					<ExtendedTooltip name="ТоварыГруппа1РасширеннаяПодсказка" id="143"/>
+					<ChildItems>
+						<InputField name="ТоварыЗапрошенноеКоличество" id="96">
+							<DataPath>Объект.Товары.ЗапрошенноеКоличество</DataPath>
+							<EditMode>EnterOnInput</EditMode>
+							<ExtendedEditMultipleValues>true</ExtendedEditMultipleValues>
+							<ContextMenu name="ТоварыЗапрошенноеКоличествоКонтекстноеМеню" id="97"/>
+							<ExtendedTooltip name="ТоварыЗапрошенноеКоличествоРасширеннаяПодсказка" id="98"/>
+						</InputField>
+						<ColumnGroup name="ТоварыГруппа4" id="148">
+							<Group>Horizontal</Group>
+							<ExtendedTooltip name="ТоварыГруппа4РасширеннаяПодсказка" id="149"/>
+							<ChildItems>
+								<InputField name="ТоварыЗапрошеннаяУпаковка" id="99">
+									<DataPath>Объект.Товары.ЗапрошеннаяУпаковка</DataPath>
+									<EditMode>EnterOnInput</EditMode>
+									<ExtendedEditMultipleValues>true</ExtendedEditMultipleValues>
+									<ContextMenu name="ТоварыЗапрошеннаяУпаковкаКонтекстноеМеню" id="100"/>
+									<ExtendedTooltip name="ТоварыЗапрошеннаяУпаковкаРасширеннаяПодсказка" id="101"/>
+								</InputField>
+								<InputField name="ТоварыУпаковкаЗаказа" id="114">
+									<DataPath>Объект.Товары.УпаковкаЗаказа</DataPath>
+									<EditMode>EnterOnInput</EditMode>
+									<ExtendedEditMultipleValues>true</ExtendedEditMultipleValues>
+									<ContextMenu name="ТоварыУпаковкаЗаказаКонтекстноеМеню" id="115"/>
+									<ExtendedTooltip name="ТоварыУпаковкаЗаказаРасширеннаяПодсказка" id="116"/>
+								</InputField>
+							</ChildItems>
+						</ColumnGroup>
+					</ChildItems>
+				</ColumnGroup>
+				<ColumnGroup name="ТоварыГруппа2" id="144">
+					<ExtendedTooltip name="ТоварыГруппа2РасширеннаяПодсказка" id="145"/>
+					<ChildItems>
+						<InputField name="ТоварыЦенаТаргет" id="102">
+							<DataPath>Объект.Товары.ЦенаТаргет</DataPath>
+							<EditMode>EnterOnInput</EditMode>
+							<ExtendedEditMultipleValues>true</ExtendedEditMultipleValues>
+							<ContextMenu name="ТоварыЦенаТаргетКонтекстноеМеню" id="103"/>
+							<ExtendedTooltip name="ТоварыЦенаТаргетРасширеннаяПодсказка" id="104"/>
+						</InputField>
+						<InputField name="ТоварыЦена" id="105">
+							<DataPath>Объект.Товары.ВходнаяЦена</DataPath>
+							<EditMode>EnterOnInput</EditMode>
+							<ExtendedEditMultipleValues>true</ExtendedEditMultipleValues>
+							<ContextMenu name="ТоварыЦенаКонтекстноеМеню" id="106"/>
+							<ExtendedTooltip name="ТоварыЦенаРасширеннаяПодсказка" id="107"/>
+						</InputField>
+					</ChildItems>
+				</ColumnGroup>
+				<InputField name="ТоварыВидЦеныПоставщика" id="165">
+					<DataPath>Объект.Товары.ВидЦеныПоставщика</DataPath>
+					<EditMode>EnterOnInput</EditMode>
+					<ExtendedEditMultipleValues>true</ExtendedEditMultipleValues>
+					<ContextMenu name="ТоварыВидЦеныПоставщикаКонтекстноеМеню" id="166"/>
+					<ExtendedTooltip name="ТоварыВидЦеныПоставщикаРасширеннаяПодсказка" id="167"/>
+				</InputField>
+				<ColumnGroup name="ТоварыГруппа3" id="146">
+					<ExtendedTooltip name="ТоварыГруппа3РасширеннаяПодсказка" id="147"/>
+					<ChildItems>
+						<InputField name="ТоварыСрокПоставкиТаргет" id="108">
+							<DataPath>Объект.Товары.СрокПоставкиТаргет</DataPath>
+							<EditMode>EnterOnInput</EditMode>
+							<ExtendedEditMultipleValues>true</ExtendedEditMultipleValues>
+							<ContextMenu name="ТоварыСрокПоставкиТаргетКонтекстноеМеню" id="109"/>
+							<ExtendedTooltip name="ТоварыСрокПоставкиТаргетРасширеннаяПодсказка" id="110"/>
+						</InputField>
+						<InputField name="ТоварыСрокПоставки" id="111">
+							<DataPath>Объект.Товары.СрокПоставки</DataPath>
+							<EditMode>EnterOnInput</EditMode>
+							<ExtendedEditMultipleValues>true</ExtendedEditMultipleValues>
+							<ContextMenu name="ТоварыСрокПоставкиКонтекстноеМеню" id="112"/>
+							<ExtendedTooltip name="ТоварыСрокПоставкиРасширеннаяПодсказка" id="113"/>
+						</InputField>
+					</ChildItems>
+				</ColumnGroup>
+				<InputField name="ТоварыМинимальнаяПартияПоставки" id="117">
+					<DataPath>Объект.Товары.МинимальнаяПартияПоставки</DataPath>
+					<EditMode>EnterOnInput</EditMode>
+					<ExtendedEditMultipleValues>true</ExtendedEditMultipleValues>
+					<ContextMenu name="ТоварыМинимальнаяПартияПоставкиКонтекстноеМеню" id="118"/>
+					<ExtendedTooltip name="ТоварыМинимальнаяПартияПоставкиРасширеннаяПодсказка" id="119"/>
+				</InputField>
+				<InputField name="ТоварыКратность" id="120">
+					<DataPath>Объект.Товары.Кратность</DataPath>
+					<EditMode>EnterOnInput</EditMode>
+					<ExtendedEditMultipleValues>true</ExtendedEditMultipleValues>
+					<ContextMenu name="ТоварыКратностьКонтекстноеМеню" id="121"/>
+					<ExtendedTooltip name="ТоварыКратностьРасширеннаяПодсказка" id="122"/>
+				</InputField>
+				<InputField name="ТоварыСтандартноеПримечание" id="162">
+					<DataPath>Объект.Товары.СтандартноеПримечание</DataPath>
+					<EditMode>EnterOnInput</EditMode>
+					<ExtendedEditMultipleValues>true</ExtendedEditMultipleValues>
+					<ContextMenu name="ТоварыСтандартноеПримечаниеКонтекстноеМеню" id="163"/>
+					<ExtendedTooltip name="ТоварыСтандартноеПримечаниеРасширеннаяПодсказка" id="164"/>
+				</InputField>
+				<ColumnGroup name="ТоварыГруппа5" id="150">
+					<ExtendedTooltip name="ТоварыГруппа5РасширеннаяПодсказка" id="151"/>
+					<ChildItems>
+						<InputField name="ТоварыКомментарийКлиента" id="152">
+							<DataPath>Объект.Товары.ТребованиеКлиента.КомментарийКлиента</DataPath>
+							<EditMode>EnterOnInput</EditMode>
+							<ExtendedEditMultipleValues>true</ExtendedEditMultipleValues>
+							<ContextMenu name="ТоварыКомментарийКлиентаКонтекстноеМеню" id="153"/>
+							<ExtendedTooltip name="ТоварыКомментарийКлиентаРасширеннаяПодсказка" id="154"/>
+						</InputField>
+						<InputField name="ТоварыКомментарийЗапросЦен" id="123">
+							<DataPath>Объект.Товары.КомментарийЗапросЦен</DataPath>
+							<EditMode>EnterOnInput</EditMode>
+							<ExtendedEditMultipleValues>true</ExtendedEditMultipleValues>
+							<ContextMenu name="ТоварыКомментарийЗапросЦенКонтекстноеМеню" id="124"/>
+							<ExtendedTooltip name="ТоварыКомментарийЗапросЦенРасширеннаяПодсказка" id="125"/>
+						</InputField>
+					</ChildItems>
+				</ColumnGroup>
+				<InputField name="ТоварыРегистрацияЦенНоменклатурыПоставщика" id="168">
+					<DataPath>Объект.Товары.РегистрацияЦенНоменклатурыПоставщика</DataPath>
+					<Title>
+						<v8:item>
+							<v8:lang>ru</v8:lang>
+							<v8:content>Документ</v8:content>
+						</v8:item>
+					</Title>
+					<EditMode>EnterOnInput</EditMode>
+					<ExtendedEditMultipleValues>true</ExtendedEditMultipleValues>
+					<ContextMenu name="ТоварыРегистрацияЦенНоменклатурыПоставщикаКонтекстноеМеню" id="169"/>
+					<ExtendedTooltip name="ТоварыРегистрацияЦенНоменклатурыПоставщикаРасширеннаяПодсказка" id="170"/>
+				</InputField>
+			</ChildItems>
+		</Table>
+	</ChildItems>
+	<Attributes>
+		<Attribute name="Объект" id="1">
+			<Type>
+				<v8:Type>cfg:DocumentObject.ПС_ЗапросКоммерческихПредложенийПоставщиков</v8:Type>
+			</Type>
+			<MainAttribute>true</MainAttribute>
+			<SavedData>true</SavedData>
+			<UseAlways>
+				<Field>Объект.RegisterRecords</Field>
+			</UseAlways>
+			<Columns>
+				<AdditionalColumns table="Объект.Поставщики"/>
+				<AdditionalColumns table="Объект.Товары">
+					<Column name="Показывать" id="3">
+						<Title>
+							<v8:item>
+								<v8:lang>ru</v8:lang>
+								<v8:content>Показывать</v8:content>
+							</v8:item>
+						</Title>
+						<Type>
+							<v8:Type>xs:boolean</v8:Type>
+						</Type>
+					</Column>
+				</AdditionalColumns>
+			</Columns>
+		</Attribute>
+	</Attributes>
+</Form>

@@ -1,0 +1,19 @@
+# Временные файлы и артефакты
+build/
+temp/
+*.log
+
+# Бинарники 1С
+*.cf
+*.cfe
+*.epf
+*.erf
+*.dt
+
+# Локальные настройки
+tools/env.local.ps1
+.env
+
+# Редакторы
+.vscode/
+.idea/

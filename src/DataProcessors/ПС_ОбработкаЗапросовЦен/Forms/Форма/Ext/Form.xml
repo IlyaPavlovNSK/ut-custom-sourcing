@@ -1,0 +1,989 @@
+﻿<?xml version="1.0" encoding="UTF-8"?>
+<Form xmlns="http://v8.1c.ru/8.3/xcf/logform" xmlns:app="http://v8.1c.ru/8.2/managed-application/core" xmlns:cfg="http://v8.1c.ru/8.1/data/enterprise/current-config" xmlns:dcscor="http://v8.1c.ru/8.1/data-composition-system/core" xmlns:dcssch="http://v8.1c.ru/8.1/data-composition-system/schema" xmlns:dcsset="http://v8.1c.ru/8.1/data-composition-system/settings" xmlns:ent="http://v8.1c.ru/8.1/data/enterprise" xmlns:lf="http://v8.1c.ru/8.2/managed-application/logform" xmlns:style="http://v8.1c.ru/8.1/data/ui/style" xmlns:sys="http://v8.1c.ru/8.1/data/ui/fonts/system" xmlns:v8="http://v8.1c.ru/8.1/data/core" xmlns:v8ui="http://v8.1c.ru/8.1/data/ui" xmlns:web="http://v8.1c.ru/8.1/data/ui/colors/web" xmlns:win="http://v8.1c.ru/8.1/data/ui/colors/windows" xmlns:xr="http://v8.1c.ru/8.3/xcf/readable" xmlns:xs="http://www.w3.org/2001/XMLSchema" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" version="2.20">
+	<AutoCommandBar name="ФормаКоманднаяПанель" id="-1"/>
+	<Events>
+		<Event name="OnOpen">ПриОткрытии</Event>
+		<Event name="OnCreateAtServer">ПриСозданииНаСервере</Event>
+	</Events>
+	<ChildItems>
+		<UsualGroup name="Группа2" id="120">
+			<Representation>None</Representation>
+			<ShowTitle>false</ShowTitle>
+			<ExtendedTooltip name="Группа2РасширеннаяПодсказка" id="121"/>
+			<ChildItems>
+				<InputField name="Ответственный" id="1">
+					<DataPath>ОтветственныйОтбор</DataPath>
+					<ExtendedEditMultipleValues>true</ExtendedEditMultipleValues>
+					<ContextMenu name="ОтветственныйКонтекстноеМеню" id="2"/>
+					<ExtendedTooltip name="ОтветственныйРасширеннаяПодсказка" id="3"/>
+				</InputField>
+				<Button name="ФормаОбновить" id="4">
+					<Type>UsualButton</Type>
+					<CommandName>Form.Command.Обновить</CommandName>
+					<ExtendedTooltip name="ФормаОбновитьРасширеннаяПодсказка" id="5"/>
+				</Button>
+			</ChildItems>
+		</UsualGroup>
+		<UsualGroup name="Группа1" id="70">
+			<Representation>None</Representation>
+			<ShowTitle>false</ShowTitle>
+			<ExtendedTooltip name="Группа1РасширеннаяПодсказка" id="71"/>
+			<ChildItems>
+				<UsualGroup name="ГруппаЛево" id="72">
+					<Title>
+						<v8:item>
+							<v8:lang>ru</v8:lang>
+							<v8:content>Группа лево</v8:content>
+						</v8:item>
+					</Title>
+					<ToolTip>
+						<v8:item>
+							<v8:lang>ru</v8:lang>
+							<v8:content>Группа лево</v8:content>
+						</v8:item>
+					</ToolTip>
+					<Representation>None</Representation>
+					<ShowTitle>false</ShowTitle>
+					<ExtendedTooltip name="ГруппаЛевоРасширеннаяПодсказка" id="73"/>
+					<ChildItems>
+						<Table name="ЭтапыЗапросовЦен" id="74">
+							<Representation>Tree</Representation>
+							<SelectionMode>SingleRow</SelectionMode>
+							<AutoInsertNewRow>true</AutoInsertNewRow>
+							<InitialTreeView>ExpandAllLevels</InitialTreeView>
+							<EnableStartDrag>true</EnableStartDrag>
+							<EnableDrag>true</EnableDrag>
+							<DataPath>ЭтапыЗапросовЦен</DataPath>
+							<ContextMenu name="ЭтапыЗапросовЦенКонтекстноеМеню" id="75"/>
+							<AutoCommandBar name="ЭтапыЗапросовЦенКоманднаяПанель" id="76">
+								<Autofill>false</Autofill>
+							</AutoCommandBar>
+							<ExtendedTooltip name="ЭтапыЗапросовЦенРасширеннаяПодсказка" id="77"/>
+							<SearchStringAddition name="ЭтапыЗапросовЦенСтрокаПоиска" id="78">
+								<AdditionSource>
+									<Item>ЭтапыЗапросовЦен</Item>
+									<Type>SearchStringRepresentation</Type>
+								</AdditionSource>
+								<ContextMenu name="ЭтапыЗапросовЦенСтрокаПоискаКонтекстноеМеню" id="79"/>
+								<ExtendedTooltip name="ЭтапыЗапросовЦенСтрокаПоискаРасширеннаяПодсказка" id="80"/>
+							</SearchStringAddition>
+							<ViewStatusAddition name="ЭтапыЗапросовЦенСостояниеПросмотра" id="81">
+								<AdditionSource>
+									<Item>ЭтапыЗапросовЦен</Item>
+									<Type>ViewStatusRepresentation</Type>
+								</AdditionSource>
+								<ContextMenu name="ЭтапыЗапросовЦенСостояниеПросмотраКонтекстноеМеню" id="82"/>
+								<ExtendedTooltip name="ЭтапыЗапросовЦенСостояниеПросмотраРасширеннаяПодсказка" id="83"/>
+							</ViewStatusAddition>
+							<SearchControlAddition name="ЭтапыЗапросовЦенУправлениеПоиском" id="84">
+								<AdditionSource>
+									<Item>ЭтапыЗапросовЦен</Item>
+									<Type>SearchControl</Type>
+								</AdditionSource>
+								<ContextMenu name="ЭтапыЗапросовЦенУправлениеПоискомКонтекстноеМеню" id="85"/>
+								<ExtendedTooltip name="ЭтапыЗапросовЦенУправлениеПоискомРасширеннаяПодсказка" id="86"/>
+							</SearchControlAddition>
+							<Events>
+								<Event name="OnActivateRow">ЭтапыЗапросовЦенПриАктивизацииСтроки</Event>
+							</Events>
+							<ChildItems>
+								<InputField name="ЭтапыЗапросовЦенОтветственный" id="87">
+									<DataPath>ЭтапыЗапросовЦен.Ответственный</DataPath>
+									<EditMode>EnterOnInput</EditMode>
+									<ExtendedEditMultipleValues>true</ExtendedEditMultipleValues>
+									<ContextMenu name="ЭтапыЗапросовЦенОтветственныйКонтекстноеМеню" id="88"/>
+									<ExtendedTooltip name="ЭтапыЗапросовЦенОтветственныйРасширеннаяПодсказка" id="89"/>
+								</InputField>
+								<InputField name="ЭтапыЗапросовЦенЭтап" id="90">
+									<DataPath>ЭтапыЗапросовЦен.Этап</DataPath>
+									<EditMode>EnterOnInput</EditMode>
+									<ExtendedEditMultipleValues>true</ExtendedEditMultipleValues>
+									<ContextMenu name="ЭтапыЗапросовЦенЭтапКонтекстноеМеню" id="91"/>
+									<ExtendedTooltip name="ЭтапыЗапросовЦенЭтапРасширеннаяПодсказка" id="92"/>
+								</InputField>
+								<InputField name="ЭтапыЗапросовЦенКоличествоПросрочено" id="93">
+									<DataPath>ЭтапыЗапросовЦен.КоличествоПросрочено</DataPath>
+									<EditMode>EnterOnInput</EditMode>
+									<ExtendedEditMultipleValues>true</ExtendedEditMultipleValues>
+									<ContextMenu name="ЭтапыЗапросовЦенКоличествоПросроченоКонтекстноеМеню" id="94"/>
+									<ExtendedTooltip name="ЭтапыЗапросовЦенКоличествоПросроченоРасширеннаяПодсказка" id="95"/>
+								</InputField>
+								<InputField name="ЭтапыЗапросовЦенКоличествоВсего" id="96">
+									<DataPath>ЭтапыЗапросовЦен.КоличествоВсего</DataPath>
+									<EditMode>EnterOnInput</EditMode>
+									<ExtendedEditMultipleValues>true</ExtendedEditMultipleValues>
+									<ContextMenu name="ЭтапыЗапросовЦенКоличествоВсегоКонтекстноеМеню" id="97"/>
+									<ExtendedTooltip name="ЭтапыЗапросовЦенКоличествоВсегоРасширеннаяПодсказка" id="98"/>
+								</InputField>
+							</ChildItems>
+						</Table>
+					</ChildItems>
+				</UsualGroup>
+				<UsualGroup name="ГруппаПраво" id="99">
+					<Title>
+						<v8:item>
+							<v8:lang>ru</v8:lang>
+							<v8:content>Группа право</v8:content>
+						</v8:item>
+					</Title>
+					<ToolTip>
+						<v8:item>
+							<v8:lang>ru</v8:lang>
+							<v8:content>Группа право</v8:content>
+						</v8:item>
+					</ToolTip>
+					<Representation>None</Representation>
+					<ShowTitle>false</ShowTitle>
+					<ExtendedTooltip name="ГруппаПравоРасширеннаяПодсказка" id="100"/>
+					<ChildItems>
+						<Table name="Поставщики" id="101">
+							<Representation>List</Representation>
+							<AutoInsertNewRow>true</AutoInsertNewRow>
+							<EnableStartDrag>true</EnableStartDrag>
+							<EnableDrag>true</EnableDrag>
+							<DataPath>Поставщики</DataPath>
+							<RowFilter xsi:nil="true"/>
+							<ContextMenu name="ПоставщикиКонтекстноеМеню" id="102"/>
+							<AutoCommandBar name="ПоставщикиКоманднаяПанель" id="103"/>
+							<ExtendedTooltip name="ПоставщикиРасширеннаяПодсказка" id="104"/>
+							<SearchStringAddition name="ПоставщикиСтрокаПоиска" id="105">
+								<AdditionSource>
+									<Item>Поставщики</Item>
+									<Type>SearchStringRepresentation</Type>
+								</AdditionSource>
+								<ContextMenu name="ПоставщикиСтрокаПоискаКонтекстноеМеню" id="106"/>
+								<ExtendedTooltip name="ПоставщикиСтрокаПоискаРасширеннаяПодсказка" id="107"/>
+							</SearchStringAddition>
+							<ViewStatusAddition name="ПоставщикиСостояниеПросмотра" id="108">
+								<AdditionSource>
+									<Item>Поставщики</Item>
+									<Type>ViewStatusRepresentation</Type>
+								</AdditionSource>
+								<ContextMenu name="ПоставщикиСостояниеПросмотраКонтекстноеМеню" id="109"/>
+								<ExtendedTooltip name="ПоставщикиСостояниеПросмотраРасширеннаяПодсказка" id="110"/>
+							</ViewStatusAddition>
+							<SearchControlAddition name="ПоставщикиУправлениеПоиском" id="111">
+								<AdditionSource>
+									<Item>Поставщики</Item>
+									<Type>SearchControl</Type>
+								</AdditionSource>
+								<ContextMenu name="ПоставщикиУправлениеПоискомКонтекстноеМеню" id="112"/>
+								<ExtendedTooltip name="ПоставщикиУправлениеПоискомРасширеннаяПодсказка" id="113"/>
+							</SearchControlAddition>
+							<Events>
+								<Event name="OnActivateRow">ПоставщикиПриАктивизацииСтроки</Event>
+							</Events>
+							<ChildItems>
+								<InputField name="ПоставщикиПоставщик" id="114">
+									<DataPath>Поставщики.Поставщик</DataPath>
+									<EditMode>EnterOnInput</EditMode>
+									<ExtendedEditMultipleValues>true</ExtendedEditMultipleValues>
+									<ContextMenu name="ПоставщикиПоставщикКонтекстноеМеню" id="115"/>
+									<ExtendedTooltip name="ПоставщикиПоставщикРасширеннаяПодсказка" id="116"/>
+								</InputField>
+								<InputField name="ПоставщикиКоличество" id="117">
+									<DataPath>Поставщики.КоличествоВсего</DataPath>
+									<EditMode>EnterOnInput</EditMode>
+									<ExtendedEditMultipleValues>true</ExtendedEditMultipleValues>
+									<ContextMenu name="ПоставщикиКоличествоКонтекстноеМеню" id="118"/>
+									<ExtendedTooltip name="ПоставщикиКоличествоРасширеннаяПодсказка" id="119"/>
+								</InputField>
+							</ChildItems>
+						</Table>
+					</ChildItems>
+				</UsualGroup>
+			</ChildItems>
+		</UsualGroup>
+		<Table name="ЗапросыЦен" id="6">
+			<Representation>Tree</Representation>
+			<AutoInsertNewRow>true</AutoInsertNewRow>
+			<EnableStartDrag>true</EnableStartDrag>
+			<EnableDrag>true</EnableDrag>
+			<DataPath>ЗапросыЦен</DataPath>
+			<RowFilter xsi:nil="true"/>
+			<ContextMenu name="ЗапросыЦенКонтекстноеМеню" id="7"/>
+			<AutoCommandBar name="ЗапросыЦенКоманднаяПанель" id="8">
+				<Autofill>false</Autofill>
+				<ChildItems>
+					<Button name="ЗапросыЦенСформироватьЗапросКПП" id="122">
+						<Type>CommandBarButton</Type>
+						<DefaultButton>true</DefaultButton>
+						<CommandName>Form.Command.СформироватьЗапросКПП</CommandName>
+						<ExtendedTooltip name="ЗапросыЦенСформироватьЗапросКППРасширеннаяПодсказка" id="123"/>
+					</Button>
+				</ChildItems>
+			</AutoCommandBar>
+			<ExtendedTooltip name="ЗапросыЦенРасширеннаяПодсказка" id="9"/>
+			<SearchStringAddition name="ЗапросыЦенСтрокаПоиска" id="10">
+				<AdditionSource>
+					<Item>ЗапросыЦен</Item>
+					<Type>SearchStringRepresentation</Type>
+				</AdditionSource>
+				<ContextMenu name="ЗапросыЦенСтрокаПоискаКонтекстноеМеню" id="11"/>
+				<ExtendedTooltip name="ЗапросыЦенСтрокаПоискаРасширеннаяПодсказка" id="12"/>
+			</SearchStringAddition>
+			<ViewStatusAddition name="ЗапросыЦенСостояниеПросмотра" id="13">
+				<AdditionSource>
+					<Item>ЗапросыЦен</Item>
+					<Type>ViewStatusRepresentation</Type>
+				</AdditionSource>
+				<ContextMenu name="ЗапросыЦенСостояниеПросмотраКонтекстноеМеню" id="14"/>
+				<ExtendedTooltip name="ЗапросыЦенСостояниеПросмотраРасширеннаяПодсказка" id="15"/>
+			</ViewStatusAddition>
+			<SearchControlAddition name="ЗапросыЦенУправлениеПоиском" id="16">
+				<AdditionSource>
+					<Item>ЗапросыЦен</Item>
+					<Type>SearchControl</Type>
+				</AdditionSource>
+				<ContextMenu name="ЗапросыЦенУправлениеПоискомКонтекстноеМеню" id="17"/>
+				<ExtendedTooltip name="ЗапросыЦенУправлениеПоискомРасширеннаяПодсказка" id="18"/>
+			</SearchControlAddition>
+			<ChildItems>
+				<ColumnGroup name="ЭтапыЗапросовЦенГруппа6" id="65">
+					<ExtendedTooltip name="ЭтапыЗапросовЦенГруппа6РасширеннаяПодсказка" id="66"/>
+					<ChildItems>
+						<InputField name="ЗапросыЦенЭтап" id="19">
+							<DataPath>ЗапросыЦен.Этап</DataPath>
+							<EditMode>EnterOnInput</EditMode>
+							<ExtendedEditMultipleValues>true</ExtendedEditMultipleValues>
+							<ContextMenu name="ЗапросыЦенЭтапКонтекстноеМеню" id="20"/>
+							<ExtendedTooltip name="ЗапросыЦенЭтапРасширеннаяПодсказка" id="21"/>
+						</InputField>
+						<InputField name="ЗапросыЦенВидЗапроса" id="67">
+							<DataPath>ЗапросыЦен.ВидЗапроса</DataPath>
+							<EditMode>EnterOnInput</EditMode>
+							<ExtendedEditMultipleValues>true</ExtendedEditMultipleValues>
+							<ContextMenu name="ЗапросыЦенВидЗапросаКонтекстноеМеню" id="68"/>
+							<ExtendedTooltip name="ЗапросыЦенВидЗапросаРасширеннаяПодсказка" id="69"/>
+						</InputField>
+					</ChildItems>
+				</ColumnGroup>
+				<InputField name="ЗапросыЦенПоставщик" id="49">
+					<DataPath>ЗапросыЦен.Поставщик</DataPath>
+					<EditMode>EnterOnInput</EditMode>
+					<ExtendedEditMultipleValues>true</ExtendedEditMultipleValues>
+					<ContextMenu name="ЗапросыЦенПоставщикКонтекстноеМеню" id="50"/>
+					<ExtendedTooltip name="ЗапросыЦенПоставщикРасширеннаяПодсказка" id="51"/>
+				</InputField>
+				<ColumnGroup name="ЭтапыЗапросовЦенГруппа1" id="55">
+					<ExtendedTooltip name="ЭтапыЗапросовЦенГруппа1РасширеннаяПодсказка" id="56"/>
+					<ChildItems>
+						<InputField name="ЗапросыЦенПроизводитель" id="46">
+							<DataPath>ЗапросыЦен.Производитель</DataPath>
+							<EditMode>EnterOnInput</EditMode>
+							<ExtendedEditMultipleValues>true</ExtendedEditMultipleValues>
+							<ContextMenu name="ЗапросыЦенПроизводительКонтекстноеМеню" id="47"/>
+							<ExtendedTooltip name="ЗапросыЦенПроизводительРасширеннаяПодсказка" id="48"/>
+						</InputField>
+						<InputField name="ЗапросыЦенНоменклатура" id="31">
+							<DataPath>ЗапросыЦен.Номенклатура</DataPath>
+							<EditMode>EnterOnInput</EditMode>
+							<ExtendedEditMultipleValues>true</ExtendedEditMultipleValues>
+							<ContextMenu name="ЗапросыЦенНоменклатураКонтекстноеМеню" id="32"/>
+							<ExtendedTooltip name="ЗапросыЦенНоменклатураРасширеннаяПодсказка" id="33"/>
+						</InputField>
+					</ChildItems>
+				</ColumnGroup>
+				<ColumnGroup name="ЭтапыЗапросовЦенГруппа2" id="57">
+					<ExtendedTooltip name="ЭтапыЗапросовЦенГруппа2РасширеннаяПодсказка" id="58"/>
+					<ChildItems>
+						<InputField name="ЗапросыЦенЗапрошеннаяУпаковка" id="25">
+							<DataPath>ЗапросыЦен.ЗапрошеннаяУпаковка</DataPath>
+							<EditMode>EnterOnInput</EditMode>
+							<ExtendedEditMultipleValues>true</ExtendedEditMultipleValues>
+							<ContextMenu name="ЗапросыЦенЗапрошеннаяУпаковкаКонтекстноеМеню" id="26"/>
+							<ExtendedTooltip name="ЗапросыЦенЗапрошеннаяУпаковкаРасширеннаяПодсказка" id="27"/>
+						</InputField>
+						<InputField name="ЗапросыЦенЗапрошенноеКоличество" id="22">
+							<DataPath>ЗапросыЦен.ЗапрошенноеКоличество</DataPath>
+							<EditMode>EnterOnInput</EditMode>
+							<ExtendedEditMultipleValues>true</ExtendedEditMultipleValues>
+							<ContextMenu name="ЗапросыЦенЗапрошенноеКоличествоКонтекстноеМеню" id="23"/>
+							<ExtendedTooltip name="ЗапросыЦенЗапрошенноеКоличествоРасширеннаяПодсказка" id="24"/>
+						</InputField>
+					</ChildItems>
+				</ColumnGroup>
+				<ColumnGroup name="ЭтапыЗапросовЦенГруппа3" id="59">
+					<ExtendedTooltip name="ЭтапыЗапросовЦенГруппа3РасширеннаяПодсказка" id="60"/>
+					<ChildItems>
+						<InputField name="ЗапросыЦенЦенаТаргет" id="37">
+							<DataPath>ЗапросыЦен.ЦенаТаргет</DataPath>
+							<EditMode>EnterOnInput</EditMode>
+							<ExtendedEditMultipleValues>true</ExtendedEditMultipleValues>
+							<ContextMenu name="ЗапросыЦенЦенаТаргетКонтекстноеМеню" id="38"/>
+							<ExtendedTooltip name="ЗапросыЦенЦенаТаргетРасширеннаяПодсказка" id="39"/>
+						</InputField>
+						<InputField name="ЗапросыЦенСрокПоставкиТаргет" id="34">
+							<DataPath>ЗапросыЦен.СрокПоставкиТаргет</DataPath>
+							<EditMode>EnterOnInput</EditMode>
+							<ExtendedEditMultipleValues>true</ExtendedEditMultipleValues>
+							<ContextMenu name="ЗапросыЦенСрокПоставкиТаргетКонтекстноеМеню" id="35"/>
+							<ExtendedTooltip name="ЗапросыЦенСрокПоставкиТаргетРасширеннаяПодсказка" id="36"/>
+						</InputField>
+					</ChildItems>
+				</ColumnGroup>
+				<ColumnGroup name="ЭтапыЗапросовЦенГруппа4" id="61">
+					<ExtendedTooltip name="ЭтапыЗапросовЦенГруппа4РасширеннаяПодсказка" id="62"/>
+					<ChildItems>
+						<InputField name="ЗапросыЦенКомментарийЗапросЦен" id="40">
+							<DataPath>ЗапросыЦен.КомментарийЗапросЦен</DataPath>
+							<EditMode>EnterOnInput</EditMode>
+							<ExtendedEditMultipleValues>true</ExtendedEditMultipleValues>
+							<ContextMenu name="ЗапросыЦенКомментарийЗапросЦенКонтекстноеМеню" id="41"/>
+							<ExtendedTooltip name="ЗапросыЦенКомментарийЗапросЦенРасширеннаяПодсказка" id="42"/>
+						</InputField>
+						<InputField name="ЗапросыЦенКомментарийКлиента" id="28">
+							<DataPath>ЗапросыЦен.КомментарийКлиента</DataPath>
+							<EditMode>EnterOnInput</EditMode>
+							<ExtendedEditMultipleValues>true</ExtendedEditMultipleValues>
+							<ContextMenu name="ЗапросыЦенКомментарийКлиентаКонтекстноеМеню" id="29"/>
+							<ExtendedTooltip name="ЗапросыЦенКомментарийКлиентаРасширеннаяПодсказка" id="30"/>
+						</InputField>
+					</ChildItems>
+				</ColumnGroup>
+				<InputField name="ЗапросыЦенАвтор" id="124">
+					<DataPath>ЗапросыЦен.Автор</DataPath>
+					<EditMode>EnterOnInput</EditMode>
+					<ExtendedEditMultipleValues>true</ExtendedEditMultipleValues>
+					<ContextMenu name="ЗапросыЦенАвторКонтекстноеМеню" id="125"/>
+					<ExtendedTooltip name="ЗапросыЦенАвторРасширеннаяПодсказка" id="126"/>
+				</InputField>
+				<ColumnGroup name="ЭтапыЗапросовЦенГруппа5" id="63">
+					<ExtendedTooltip name="ЭтапыЗапросовЦенГруппа5РасширеннаяПодсказка" id="64"/>
+					<ChildItems>
+						<InputField name="ЗапросыЦенЗапросКПП" id="52">
+							<DataPath>ЗапросыЦен.ЗапросКПП</DataPath>
+							<EditMode>EnterOnInput</EditMode>
+							<ExtendedEditMultipleValues>true</ExtendedEditMultipleValues>
+							<ContextMenu name="ЗапросыЦенЗапросКППКонтекстноеМеню" id="53"/>
+							<ExtendedTooltip name="ЗапросыЦенЗапросКППРасширеннаяПодсказка" id="54"/>
+						</InputField>
+						<InputField name="ЗапросыЦенТребованиеКлиента" id="43">
+							<DataPath>ЗапросыЦен.ТребованиеКлиента</DataPath>
+							<EditMode>EnterOnInput</EditMode>
+							<ExtendedEditMultipleValues>true</ExtendedEditMultipleValues>
+							<ContextMenu name="ЗапросыЦенТребованиеКлиентаКонтекстноеМеню" id="44"/>
+							<ExtendedTooltip name="ЗапросыЦенТребованиеКлиентаРасширеннаяПодсказка" id="45"/>
+						</InputField>
+					</ChildItems>
+				</ColumnGroup>
+			</ChildItems>
+		</Table>
+	</ChildItems>
+	<Attributes>
+		<Attribute name="Объект" id="1">
+			<Type>
+				<v8:Type>cfg:DataProcessorObject.ПС_ОбработкаЗапросовЦен</v8:Type>
+			</Type>
+			<MainAttribute>true</MainAttribute>
+		</Attribute>
+		<Attribute name="ОтветственныйОтбор" id="2">
+			<Title>
+				<v8:item>
+					<v8:lang>ru</v8:lang>
+					<v8:content>Ответственный</v8:content>
+				</v8:item>
+			</Title>
+			<Type>
+				<v8:Type>cfg:CatalogRef.Пользователи</v8:Type>
+			</Type>
+		</Attribute>
+		<Attribute name="ЗапросыЦен" id="3">
+			<Title>
+				<v8:item>
+					<v8:lang>ru</v8:lang>
+					<v8:content>Запросы цен</v8:content>
+				</v8:item>
+			</Title>
+			<Type>
+				<v8:Type>v8:ValueTable</v8:Type>
+			</Type>
+			<Columns>
+				<Column name="Этап" id="1">
+					<Title>
+						<v8:item>
+							<v8:lang>ru</v8:lang>
+							<v8:content>Этап</v8:content>
+						</v8:item>
+					</Title>
+					<Type>
+						<v8:Type>cfg:EnumRef.ПС_ЭтапыОбработкиЗапросовЦен</v8:Type>
+					</Type>
+				</Column>
+				<Column name="ЗапрошенноеКоличество" id="2">
+					<Title>
+						<v8:item>
+							<v8:lang>ru</v8:lang>
+							<v8:content>Запрошенное количество</v8:content>
+						</v8:item>
+					</Title>
+					<Type>
+						<v8:TypeSet>cfg:DefinedType.ПС_КоличествоДробное</v8:TypeSet>
+					</Type>
+				</Column>
+				<Column name="ЗапрошеннаяУпаковка" id="3">
+					<Title>
+						<v8:item>
+							<v8:lang>ru</v8:lang>
+							<v8:content>Запрошенная упаковка</v8:content>
+						</v8:item>
+					</Title>
+					<Type>
+						<v8:Type>cfg:CatalogRef.УпаковкиЕдиницыИзмерения</v8:Type>
+					</Type>
+					<FillCheck>ShowError</FillCheck>
+				</Column>
+				<Column name="КомментарийКлиента" id="4">
+					<Title>
+						<v8:item>
+							<v8:lang>ru</v8:lang>
+							<v8:content>Комментарий клиента</v8:content>
+						</v8:item>
+					</Title>
+					<Type>
+						<v8:Type>xs:string</v8:Type>
+						<v8:StringQualifiers>
+							<v8:Length>0</v8:Length>
+							<v8:AllowedLength>Variable</v8:AllowedLength>
+						</v8:StringQualifiers>
+					</Type>
+				</Column>
+				<Column name="Номенклатура" id="5">
+					<Title>
+						<v8:item>
+							<v8:lang>ru</v8:lang>
+							<v8:content>Номенклатура</v8:content>
+						</v8:item>
+					</Title>
+					<Type>
+						<v8:Type>cfg:CatalogRef.Номенклатура</v8:Type>
+					</Type>
+					<FillCheck>ShowError</FillCheck>
+				</Column>
+				<Column name="СрокПоставкиТаргет" id="6">
+					<Title>
+						<v8:item>
+							<v8:lang>ru</v8:lang>
+							<v8:content>Срок поставки таргет</v8:content>
+						</v8:item>
+					</Title>
+					<Type>
+						<v8:Type>xs:decimal</v8:Type>
+						<v8:NumberQualifiers>
+							<v8:Digits>3</v8:Digits>
+							<v8:FractionDigits>0</v8:FractionDigits>
+							<v8:AllowedSign>Nonnegative</v8:AllowedSign>
+						</v8:NumberQualifiers>
+					</Type>
+				</Column>
+				<Column name="ЦенаТаргет" id="7">
+					<Title>
+						<v8:item>
+							<v8:lang>ru</v8:lang>
+							<v8:content>Цена таргет</v8:content>
+						</v8:item>
+					</Title>
+					<Type>
+						<v8:TypeSet>cfg:DefinedType.ДенежнаяСуммаНеотрицательная</v8:TypeSet>
+					</Type>
+				</Column>
+				<Column name="КомментарийЗапросЦен" id="8">
+					<Title>
+						<v8:item>
+							<v8:lang>ru</v8:lang>
+							<v8:content>Комментарий запрос цен</v8:content>
+						</v8:item>
+					</Title>
+					<Type>
+						<v8:Type>xs:string</v8:Type>
+						<v8:StringQualifiers>
+							<v8:Length>0</v8:Length>
+							<v8:AllowedLength>Variable</v8:AllowedLength>
+						</v8:StringQualifiers>
+					</Type>
+				</Column>
+				<Column name="ТребованиеКлиента" id="9">
+					<Title>
+						<v8:item>
+							<v8:lang>ru</v8:lang>
+							<v8:content>Требование клиента</v8:content>
+						</v8:item>
+					</Title>
+					<Type>
+						<v8:Type>cfg:CatalogRef.ПС_ТребованияКлиентов</v8:Type>
+					</Type>
+				</Column>
+				<Column name="Производитель" id="10">
+					<Title>
+						<v8:item>
+							<v8:lang>ru</v8:lang>
+							<v8:content>Производитель</v8:content>
+						</v8:item>
+					</Title>
+					<Type>
+						<v8:Type>cfg:CatalogRef.Производители</v8:Type>
+					</Type>
+					<FillCheck>ShowError</FillCheck>
+				</Column>
+				<Column name="Поставщик" id="11">
+					<Title>
+						<v8:item>
+							<v8:lang>ru</v8:lang>
+							<v8:content>Поставщик</v8:content>
+						</v8:item>
+					</Title>
+					<Type>
+						<v8:Type>cfg:CatalogRef.Партнеры</v8:Type>
+					</Type>
+				</Column>
+				<Column name="ЗапросКПП" id="12">
+					<Title>
+						<v8:item>
+							<v8:lang>ru</v8:lang>
+							<v8:content>Запрос КПП</v8:content>
+						</v8:item>
+					</Title>
+					<Type>
+						<v8:Type>cfg:DocumentRef.ПС_ЗапросКоммерческихПредложенийПоставщиков</v8:Type>
+					</Type>
+				</Column>
+				<Column name="ВидЗапроса" id="13">
+					<Title>
+						<v8:item>
+							<v8:lang>ru</v8:lang>
+							<v8:content>Вид запроса</v8:content>
+						</v8:item>
+					</Title>
+					<Type>
+						<v8:Type>cfg:EnumRef.ПС_ВидыЗапросовЦен</v8:Type>
+					</Type>
+				</Column>
+				<Column name="Автор" id="14">
+					<Title>
+						<v8:item>
+							<v8:lang>ru</v8:lang>
+							<v8:content>Автор</v8:content>
+						</v8:item>
+					</Title>
+					<Type>
+						<v8:Type>cfg:CatalogRef.Пользователи</v8:Type>
+					</Type>
+				</Column>
+				<Column name="Ответственный" id="16">
+					<Title>
+						<v8:item>
+							<v8:lang>ru</v8:lang>
+							<v8:content>Ответственный</v8:content>
+						</v8:item>
+					</Title>
+					<Type>
+						<v8:Type>cfg:CatalogRef.Пользователи</v8:Type>
+					</Type>
+				</Column>
+				<Column name="Показывать" id="15">
+					<Title>
+						<v8:item>
+							<v8:lang>ru</v8:lang>
+							<v8:content>Показывать</v8:content>
+						</v8:item>
+					</Title>
+					<Type>
+						<v8:Type>xs:boolean</v8:Type>
+					</Type>
+				</Column>
+			</Columns>
+		</Attribute>
+		<Attribute name="ЭтапыЗапросовЦен" id="4">
+			<Title>
+				<v8:item>
+					<v8:lang>ru</v8:lang>
+					<v8:content>Этапы запросов цен</v8:content>
+				</v8:item>
+			</Title>
+			<Type>
+				<v8:Type>v8:ValueTree</v8:Type>
+			</Type>
+			<Columns>
+				<Column name="Ответственный" id="1">
+					<Title>
+						<v8:item>
+							<v8:lang>ru</v8:lang>
+							<v8:content>Ответственный</v8:content>
+						</v8:item>
+					</Title>
+					<Type>
+						<v8:Type>cfg:CatalogRef.Пользователи</v8:Type>
+					</Type>
+				</Column>
+				<Column name="Этап" id="2">
+					<Title>
+						<v8:item>
+							<v8:lang>ru</v8:lang>
+							<v8:content>Этап</v8:content>
+						</v8:item>
+					</Title>
+					<Type>
+						<v8:Type>cfg:EnumRef.ПС_ЭтапыОбработкиЗапросовЦен</v8:Type>
+					</Type>
+				</Column>
+				<Column name="КоличествоПросрочено" id="3">
+					<Title>
+						<v8:item>
+							<v8:lang>ru</v8:lang>
+							<v8:content>Просрочено</v8:content>
+						</v8:item>
+					</Title>
+					<Type>
+						<v8:Type>xs:decimal</v8:Type>
+						<v8:NumberQualifiers>
+							<v8:Digits>10</v8:Digits>
+							<v8:FractionDigits>0</v8:FractionDigits>
+							<v8:AllowedSign>Any</v8:AllowedSign>
+						</v8:NumberQualifiers>
+					</Type>
+				</Column>
+				<Column name="КоличествоВсего" id="4">
+					<Title>
+						<v8:item>
+							<v8:lang>ru</v8:lang>
+							<v8:content>Всего</v8:content>
+						</v8:item>
+					</Title>
+					<Type>
+						<v8:Type>xs:decimal</v8:Type>
+						<v8:NumberQualifiers>
+							<v8:Digits>10</v8:Digits>
+							<v8:FractionDigits>0</v8:FractionDigits>
+							<v8:AllowedSign>Any</v8:AllowedSign>
+						</v8:NumberQualifiers>
+					</Type>
+				</Column>
+			</Columns>
+		</Attribute>
+		<Attribute name="Поставщики" id="5">
+			<Title>
+				<v8:item>
+					<v8:lang>ru</v8:lang>
+					<v8:content>Поставщики</v8:content>
+				</v8:item>
+			</Title>
+			<Type>
+				<v8:Type>v8:ValueTable</v8:Type>
+			</Type>
+			<Columns>
+				<Column name="Поставщик" id="1">
+					<Title>
+						<v8:item>
+							<v8:lang>ru</v8:lang>
+							<v8:content>Поставщик</v8:content>
+						</v8:item>
+					</Title>
+					<Type>
+						<v8:Type>cfg:CatalogRef.Партнеры</v8:Type>
+					</Type>
+				</Column>
+				<Column name="КоличествоВсего" id="2">
+					<Title>
+						<v8:item>
+							<v8:lang>ru</v8:lang>
+							<v8:content>Количество всего</v8:content>
+						</v8:item>
+					</Title>
+					<Type>
+						<v8:Type>xs:decimal</v8:Type>
+						<v8:NumberQualifiers>
+							<v8:Digits>10</v8:Digits>
+							<v8:FractionDigits>0</v8:FractionDigits>
+							<v8:AllowedSign>Any</v8:AllowedSign>
+						</v8:NumberQualifiers>
+					</Type>
+				</Column>
+				<Column name="Ответственный" id="3">
+					<Title>
+						<v8:item>
+							<v8:lang>ru</v8:lang>
+							<v8:content>Ответственный</v8:content>
+						</v8:item>
+					</Title>
+					<Type>
+						<v8:Type>cfg:CatalogRef.Пользователи</v8:Type>
+					</Type>
+				</Column>
+				<Column name="Этап" id="4">
+					<Title>
+						<v8:item>
+							<v8:lang>ru</v8:lang>
+							<v8:content>Этап</v8:content>
+						</v8:item>
+					</Title>
+					<Type>
+						<v8:Type>cfg:EnumRef.ПС_ЭтапыОбработкиЗапросовЦен</v8:Type>
+					</Type>
+				</Column>
+			</Columns>
+		</Attribute>
+		<Attribute name="ОсновнаяТаблица" id="6">
+			<Title>
+				<v8:item>
+					<v8:lang>ru</v8:lang>
+					<v8:content>Основная таблица</v8:content>
+				</v8:item>
+			</Title>
+			<Type>
+				<v8:Type>v8:ValueTable</v8:Type>
+			</Type>
+			<Columns>
+				<Column name="Этап" id="1">
+					<Title>
+						<v8:item>
+							<v8:lang>ru</v8:lang>
+							<v8:content>Этап</v8:content>
+						</v8:item>
+					</Title>
+					<Type>
+						<v8:Type>cfg:EnumRef.ПС_ЭтапыОбработкиЗапросовЦен</v8:Type>
+					</Type>
+				</Column>
+				<Column name="ЗапрошенноеКоличество" id="2">
+					<Title>
+						<v8:item>
+							<v8:lang>ru</v8:lang>
+							<v8:content>Запрошенное количество</v8:content>
+						</v8:item>
+					</Title>
+					<Type>
+						<v8:TypeSet>cfg:DefinedType.ПС_КоличествоДробное</v8:TypeSet>
+					</Type>
+				</Column>
+				<Column name="ЗапрошеннаяУпаковка" id="3">
+					<Title>
+						<v8:item>
+							<v8:lang>ru</v8:lang>
+							<v8:content>Запрошенная упаковка</v8:content>
+						</v8:item>
+					</Title>
+					<Type>
+						<v8:Type>cfg:CatalogRef.УпаковкиЕдиницыИзмерения</v8:Type>
+					</Type>
+					<FillCheck>ShowError</FillCheck>
+				</Column>
+				<Column name="КомментарийКлиента" id="4">
+					<Title>
+						<v8:item>
+							<v8:lang>ru</v8:lang>
+							<v8:content>Комментарий клиента</v8:content>
+						</v8:item>
+					</Title>
+					<Type>
+						<v8:Type>xs:string</v8:Type>
+						<v8:StringQualifiers>
+							<v8:Length>0</v8:Length>
+							<v8:AllowedLength>Variable</v8:AllowedLength>
+						</v8:StringQualifiers>
+					</Type>
+				</Column>
+				<Column name="Номенклатура" id="5">
+					<Title>
+						<v8:item>
+							<v8:lang>ru</v8:lang>
+							<v8:content>Номенклатура</v8:content>
+						</v8:item>
+					</Title>
+					<Type>
+						<v8:Type>cfg:CatalogRef.Номенклатура</v8:Type>
+					</Type>
+					<FillCheck>ShowError</FillCheck>
+				</Column>
+				<Column name="СрокПоставкиТаргет" id="6">
+					<Title>
+						<v8:item>
+							<v8:lang>ru</v8:lang>
+							<v8:content>Срок поставки таргет</v8:content>
+						</v8:item>
+					</Title>
+					<Type>
+						<v8:Type>xs:decimal</v8:Type>
+						<v8:NumberQualifiers>
+							<v8:Digits>3</v8:Digits>
+							<v8:FractionDigits>0</v8:FractionDigits>
+							<v8:AllowedSign>Nonnegative</v8:AllowedSign>
+						</v8:NumberQualifiers>
+					</Type>
+				</Column>
+				<Column name="ЦенаТаргет" id="7">
+					<Title>
+						<v8:item>
+							<v8:lang>ru</v8:lang>
+							<v8:content>Цена таргет</v8:content>
+						</v8:item>
+					</Title>
+					<Type>
+						<v8:TypeSet>cfg:DefinedType.ДенежнаяСуммаНеотрицательная</v8:TypeSet>
+					</Type>
+				</Column>
+				<Column name="КомментарийЗапросЦен" id="8">
+					<Title>
+						<v8:item>
+							<v8:lang>ru</v8:lang>
+							<v8:content>Комментарий запрос цен</v8:content>
+						</v8:item>
+					</Title>
+					<Type>
+						<v8:Type>xs:string</v8:Type>
+						<v8:StringQualifiers>
+							<v8:Length>0</v8:Length>
+							<v8:AllowedLength>Variable</v8:AllowedLength>
+						</v8:StringQualifiers>
+					</Type>
+				</Column>
+				<Column name="ТребованиеКлиента" id="9">
+					<Title>
+						<v8:item>
+							<v8:lang>ru</v8:lang>
+							<v8:content>Требование клиента</v8:content>
+						</v8:item>
+					</Title>
+					<Type>
+						<v8:Type>cfg:CatalogRef.ПС_ТребованияКлиентов</v8:Type>
+					</Type>
+				</Column>
+				<Column name="Производитель" id="10">
+					<Title>
+						<v8:item>
+							<v8:lang>ru</v8:lang>
+							<v8:content>Производитель</v8:content>
+						</v8:item>
+					</Title>
+					<Type>
+						<v8:Type>cfg:CatalogRef.Производители</v8:Type>
+					</Type>
+					<FillCheck>ShowError</FillCheck>
+				</Column>
+				<Column name="Поставщик" id="11">
+					<Title>
+						<v8:item>
+							<v8:lang>ru</v8:lang>
+							<v8:content>Поставщик</v8:content>
+						</v8:item>
+					</Title>
+					<Type>
+						<v8:Type>cfg:CatalogRef.Партнеры</v8:Type>
+					</Type>
+				</Column>
+				<Column name="ЗапросКПП" id="12">
+					<Title>
+						<v8:item>
+							<v8:lang>ru</v8:lang>
+							<v8:content>Запрос КПП</v8:content>
+						</v8:item>
+					</Title>
+					<Type>
+						<v8:Type>cfg:DocumentRef.ПС_ЗапросКоммерческихПредложенийПоставщиков</v8:Type>
+					</Type>
+				</Column>
+				<Column name="ВидЗапроса" id="13">
+					<Title>
+						<v8:item>
+							<v8:lang>ru</v8:lang>
+							<v8:content>Вид запроса</v8:content>
+						</v8:item>
+					</Title>
+					<Type>
+						<v8:Type>cfg:EnumRef.ПС_ВидыЗапросовЦен</v8:Type>
+					</Type>
+				</Column>
+				<Column name="Автор" id="14">
+					<Title>
+						<v8:item>
+							<v8:lang>ru</v8:lang>
+							<v8:content>Автор</v8:content>
+						</v8:item>
+					</Title>
+					<Type>
+						<v8:Type>cfg:CatalogRef.Пользователи</v8:Type>
+					</Type>
+				</Column>
+				<Column name="КоличествоПросрочено" id="15">
+					<Title>
+						<v8:item>
+							<v8:lang>ru</v8:lang>
+							<v8:content>Просрочено</v8:content>
+						</v8:item>
+					</Title>
+					<Type>
+						<v8:Type>xs:decimal</v8:Type>
+						<v8:NumberQualifiers>
+							<v8:Digits>10</v8:Digits>
+							<v8:FractionDigits>0</v8:FractionDigits>
+							<v8:AllowedSign>Any</v8:AllowedSign>
+						</v8:NumberQualifiers>
+					</Type>
+				</Column>
+				<Column name="КоличествоВсего" id="16">
+					<Title>
+						<v8:item>
+							<v8:lang>ru</v8:lang>
+							<v8:content>Всего</v8:content>
+						</v8:item>
+					</Title>
+					<Type>
+						<v8:Type>xs:decimal</v8:Type>
+						<v8:NumberQualifiers>
+							<v8:Digits>10</v8:Digits>
+							<v8:FractionDigits>0</v8:FractionDigits>
+							<v8:AllowedSign>Any</v8:AllowedSign>
+						</v8:NumberQualifiers>
+					</Type>
+				</Column>
+				<Column name="Ответственный" id="17">
+					<Title>
+						<v8:item>
+							<v8:lang>ru</v8:lang>
+							<v8:content>Ответственный</v8:content>
+						</v8:item>
+					</Title>
+					<Type>
+						<v8:Type>cfg:CatalogRef.Пользователи</v8:Type>
+					</Type>
+				</Column>
+			</Columns>
+		</Attribute>
+	</Attributes>
+	<Commands>
+		<Command name="Обновить" id="1">
+			<Title>
+				<v8:item>
+					<v8:lang>ru</v8:lang>
+					<v8:content>Обновить</v8:content>
+				</v8:item>
+			</Title>
+			<ToolTip>
+				<v8:item>
+					<v8:lang>ru</v8:lang>
+					<v8:content>Обновить</v8:content>
+				</v8:item>
+			</ToolTip>
+			<Picture>
+				<xr:Ref>StdPicture.Refresh</xr:Ref>
+				<xr:LoadTransparent>true</xr:LoadTransparent>
+			</Picture>
+			<Action>Обновить</Action>
+			<Representation>TextPicture</Representation>
+		</Command>
+		<Command name="СформироватьЗапросКПП" id="2">
+			<Title>
+				<v8:item>
+					<v8:lang>ru</v8:lang>
+					<v8:content>Сформировать</v8:content>
+				</v8:item>
+			</Title>
+			<ToolTip>
+				<v8:item>
+					<v8:lang>ru</v8:lang>
+					<v8:content>Сформировать запрос КПП</v8:content>
+				</v8:item>
+			</ToolTip>
+			<Action>СформироватьЗапросКПП</Action>
+		</Command>
+	</Commands>
+</Form>
