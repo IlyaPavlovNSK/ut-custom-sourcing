@@ -17,3 +17,6 @@ tools/env.local.ps1
 # Редакторы
 .vscode/
 .idea/
+
+# Локальные правила AI-агента
+AGENTS.md
